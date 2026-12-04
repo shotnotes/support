@@ -43,4 +43,4 @@ first few, or lets you choose which.
 
 If you close the share sheet without sharing, the shots are not counted.
 
-A paid plan, Plus, is planned that lifts this limit. It is not available yet.
+Plus, a one-time purchase that lifts this limit, is planned. It is not available yet.
