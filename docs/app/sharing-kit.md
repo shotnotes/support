@@ -11,8 +11,9 @@ a time.
 2. Tap **Share this item**, at the bottom of its form. The page shares the item
    as it is saved, so if you have changed the form, tap **Save** first: the
    button waits until you do.
-3. The other person scans the code with their phone's Camera app. Or tap
-   **Share link** and send the link with Messages, email or any other app.
+3. The other person scans the code, with **Scan a code** on their **Kit** tab or
+   with their phone's Camera app. Or tap **Share link** and send the link with
+   Messages, email or any other app.
 
 ![The page that shares a lens: a QR code, the link and the Share link button](../screenshots/app-share-kit-light.svg#only-light){ .phone loading=lazy }
 ![The page that shares a lens: a QR code, the link and the Share link button](../screenshots/app-share-kit-dark.svg#only-dark){ .phone loading=lazy }
@@ -42,6 +43,11 @@ says that the item cannot be shared. Shorten it, save, and try again.
 
 Any of these opens it in Shot Notes:
 
+- open the **Kit** tab, tap **Scan a code** and point the camera at the code.
+  Shot Notes asks to use the camera the first time, and uses it only on that
+  page to read the code. It keeps no picture and sends nothing. If you refuse
+  the camera, the page says how to allow it in your phone's Settings, and the
+  other ways below still work;
 - scan the code with the Camera app, and tap what it shows;
 - tap the link in a message or an email;
 - copy the link, open the **Kit** tab, tap **Add from a link** and paste it. It
